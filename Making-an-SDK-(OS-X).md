@@ -12,7 +12,7 @@ How To Use DREAM3DSuperbuild To Build A DREAM.3D SDK (Mac OS X)
 
 Scroll down the page until you see the **Latest Release** section.  The latest release may be a higher version than 3.7.2.
 ![](Images/OSX/cmake_download_page.png)
-Press the download link to download the tar.gz file of the latest release of CMake.  Again, the latest release may be a higher version than 3.7.2, but that is ok.
+Press the download link to download the tar.gz file of the latest release of CMake.  Again, the latest release may be a higher version than 3.8.2 but that is ok.
 
 Click on the tar.gz file that you just downloaded to expand it into a folder.
 

@@ -15,7 +15,7 @@ How To Use DREAM3DSuperbuild To Build A DREAM3D SDK (Windows 8.1/10)
 
 **2: Download and install CMake from https://cmake.org/download:**
 
-Scroll down the page until you see the **Latest Release** section.  The latest release may be a higher version than 3.8.0.
+Scroll down the page until you see the **Latest Release** section.  The latest release may be a higher version than 3.8.2.
 ![](Images/Windows/cmake_download_page.png)
 Press the download link to download the zip file of the latest release of CMake.  It does not matter if the download is for 32-bit (win32-x86) or 64-bit (win64-x64).  Again, the latest release may be a higher version than 3.8.0, but that is ok.
 
